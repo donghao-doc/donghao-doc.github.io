@@ -1,5 +1,51 @@
 # 开放能力
 
+## 用户登录
+
+**小程序登录流程**：
+
+1. 前端调用 `wx.login()`，获取临时登录凭证 `code` 提交给后端。 
+2. 后端使用 `AppID`、`AppSecret`、`code` 向微信服务器发起请求，获 取 `openid`、`session_key` 等信息，生成业务 token。
+3. 后端将 token 返回给前端，前端保存 token，并在请求拦截器携带 token 给后端。
+
+:::tip
+- `code`：有效期 5 分钟，只能使用一次。
+- `openid`：用户在当前小程序中的身份标识。
+- `session_key`：微信服务器返回给后端的用户身份凭证。
+:::
+
+```js
+<button bind:tap="handleLogin">微信登录</button>
+
+import { reqLogin } from '../../api/user'
+
+Page({
+  handleLogin() {
+    // wx.login 获取的是临时登录凭证 code
+    wx.login({
+      success: async ({ code }) => {
+        if (!code) {
+          wx.showToast({ title: '获取登录凭证失败，请重试', icon: 'none' })
+          return
+        }
+
+        try {
+          const { data } = await reqLogin(code)
+          // token 除了存到本地，还要存到 Store 中
+          wx.setStorageSync('token', data.token)
+          wx.showToast({ title: '登录成功', icon: 'success' })
+        } catch (error) {
+          wx.showToast({ title: '登录失败，请重试', icon: 'none' })
+        }
+      },
+      fail(error) {
+        wx.showToast({ title: '获取登录凭证失败，请重试', icon: 'none' })
+      },
+    })
+  },
+})
+```
+
 ## 获取微信头像
 
 给原生 `button` 设置 `open-type="chooseAvatar"`，绑定 `chooseavatar` 事件获取用户选择的头像临时路径。
