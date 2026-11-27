@@ -35,6 +35,7 @@ export default defineConfig({
         { text: '网络请求封装', link: '/mini-program/request' },
         { text: '状态管理与计算属性', link: '/mini-program/state' },
         { text: '地图与位置服务', link: '/mini-program/location' },
+        { text: '微信支付', link: '/mini-program/payment' },
       ],
     },
 
