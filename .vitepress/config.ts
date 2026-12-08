@@ -13,12 +13,16 @@ export default defineConfig({
       {
         text: '前端',
         items: [
+          { text: 'React', link: '/react/basic', activeMatch: '/react/' },
           { text: '微信小程序', link: '/mini-program/basic', activeMatch: '/mini-program/' },
         ]
       },
     ],
 
     sidebar: {
+      '/react/': [
+        { text: '基础', link: '/react/basic' },
+      ],
       '/mini-program/': [
         { text: '小程序基础', link: '/mini-program/basic' },
         { text: '小程序配置', link: '/mini-program/config' },
