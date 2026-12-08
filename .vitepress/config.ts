@@ -22,6 +22,7 @@ export default defineConfig({
     sidebar: {
       '/react/': [
         { text: '基础', link: '/react/basic' },
+        { text: '组件状态', link: '/react/state' },
       ],
       '/mini-program/': [
         { text: '小程序基础', link: '/mini-program/basic' },
