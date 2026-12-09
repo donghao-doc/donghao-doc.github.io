@@ -28,6 +28,7 @@ export default defineConfig({
         { text: '生命周期', link: '/react/lifecycle' },
         { text: '性能优化', link: '/react/performance' },
         { text: 'Ref', link: '/react/ref' },
+        { text: '其他', link: '/react/other' },
       ],
       '/mini-program/': [
         { text: '小程序基础', link: '/mini-program/basic' },
