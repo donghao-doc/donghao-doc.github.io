@@ -30,6 +30,7 @@ export default defineConfig({
         { text: 'Ref', link: '/react/ref' },
         { text: '其他', link: '/react/other' },
         { text: 'Router', link: '/react/router' },
+        { text: 'Redux', link: '/react/redux' },
       ],
       '/mini-program/': [
         { text: '小程序基础', link: '/mini-program/basic' },
