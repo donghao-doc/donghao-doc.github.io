@@ -27,6 +27,7 @@ export default defineConfig({
         { text: '样式模块化', link: '/react/style' },
         { text: '生命周期', link: '/react/lifecycle' },
         { text: '性能优化', link: '/react/performance' },
+        { text: 'Ref', link: '/react/ref' },
       ],
       '/mini-program/': [
         { text: '小程序基础', link: '/mini-program/basic' },
