@@ -24,6 +24,7 @@ export default defineConfig({
         { text: '基础', link: '/react/basic' },
         { text: '组件状态', link: '/react/state' },
         { text: '组件通信', link: '/react/communication' },
+        { text: '样式模块化', link: '/react/style' },
       ],
       '/mini-program/': [
         { text: '小程序基础', link: '/mini-program/basic' },
