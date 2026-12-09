@@ -29,6 +29,7 @@ export default defineConfig({
         { text: '性能优化', link: '/react/performance' },
         { text: 'Ref', link: '/react/ref' },
         { text: '其他', link: '/react/other' },
+        { text: 'Router', link: '/react/router' },
       ],
       '/mini-program/': [
         { text: '小程序基础', link: '/mini-program/basic' },
