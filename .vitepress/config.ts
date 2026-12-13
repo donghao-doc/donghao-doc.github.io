@@ -49,6 +49,7 @@ export default defineConfig({
         { text: '状态管理与计算属性', link: '/mini-program/state' },
         { text: '地图与位置服务', link: '/mini-program/location' },
         { text: '微信支付', link: '/mini-program/payment' },
+        { text: '云开发', link: '/mini-program/cloud' },
       ],
     },
 
