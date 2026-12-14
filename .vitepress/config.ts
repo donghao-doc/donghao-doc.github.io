@@ -15,6 +15,7 @@ export default defineConfig({
         items: [
           { text: 'React', link: '/react/basic', activeMatch: '/react/' },
           { text: '微信小程序', link: '/mini-program/basic', activeMatch: '/mini-program/' },
+          { text: '第三方库', link: '/library/pixi', activeMatch: '/library/' },
         ]
       },
     ],
@@ -51,6 +52,9 @@ export default defineConfig({
         { text: '微信支付', link: '/mini-program/payment' },
         { text: '云开发', link: '/mini-program/cloud' },
       ],
+      '/library/': [
+        { text: 'PixiJS', link: '/library/pixi' },
+      ]
     },
 
     socialLinks: [
