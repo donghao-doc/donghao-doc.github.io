@@ -54,6 +54,7 @@ export default defineConfig({
       ],
       '/library/': [
         { text: 'PixiJS', link: '/library/pixi' },
+        { text: 'Sass/SCSS', link: '/library/sass' },
       ]
     },
 
